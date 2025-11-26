@@ -1,3 +1,12 @@
+commit 6fa211b4a83b1fae90bf085c12becdbde839722e
+Author: Omar El Yaakouby <26566231n@iespoblenou.org>
+Date:   Wed Nov 26 09:28:37 2025 +0100
+
+    Add validation 1 file
+
+ validation1.txt | 62 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 62 insertions(+)
+
 commit 7929953621326ffb9a74b7253a5b0d058631127b
 Author: Omar El Yaakouby <26566231n@iespoblenou.org>
 Date:   Wed Nov 26 09:20:41 2025 +0100
