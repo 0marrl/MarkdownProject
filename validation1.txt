@@ -1,0 +1,62 @@
+commit 7929953621326ffb9a74b7253a5b0d058631127b
+Author: Omar El Yaakouby <26566231n@iespoblenou.org>
+Date:   Wed Nov 26 09:20:41 2025 +0100
+
+    Merge add-license branch into main
+
+ LICENSE.md | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 57fa71900f8a3e6a0180b744fbbe7f49d896f79f
+Author: Omar El Yaakouby <26566231n@iespoblenou.org>
+Date:   Wed Nov 26 09:16:15 2025 +0100
+
+    Enhance README with formatting
+
+ README.md | 27 +++++++++++++++++++++++++++
+ 1 file changed, 27 insertions(+)
+
+commit cc1b5060b05548d0b9a020b08077ffae53500ac2
+Author: Omar El Yaakouby <26566231n@iespoblenou.org>
+Date:   Wed Nov 26 09:02:12 2025 +0100
+
+    Add feature list table to README~
+
+ README.md | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit d07214db6ac3ddc291504cf1b4a68d88f2845319
+Author: Omar El Yaakouby <26566231n@iespoblenou.org>
+Date:   Wed Nov 26 08:49:36 2025 +0100
+
+    Add sections to README
+
+ README.md | 13 +++++++++++++
+ 1 file changed, 13 insertions(+)
+
+commit 28eed75f208d6c93bf7077da6406a15730be725d
+Author: Omar El Yaakouby <26566231n@iespoblenou.org>
+Date:   Wed Nov 26 08:42:50 2025 +0100
+
+    Add Table of Contents to README
+
+ README.md | 7 +++++++
+ 1 file changed, 7 insertions(+)
+
+commit ded7398d055ea78e376d5f4b8934fdad76c2a78c
+Author: Omar El Yaakouby <26566231n@iespoblenou.org>
+Date:   Wed Nov 26 08:32:28 2025 +0100
+
+    Add README with project introduction
+
+ README.md | 3 +++
+ 1 file changed, 3 insertions(+)
+
+commit c8410ce90698a6cb2b94ad32bbd19c6461ddad54
+Author: Omar El Yaakouby <26566231n@iespoblenou.org>
+Date:   Wed Nov 26 08:27:36 2025 +0100
+
+    Initiañ commit with .gitignore
+
+ .gitignore | 1 +
+ 1 file changed, 1 insertion(+)
