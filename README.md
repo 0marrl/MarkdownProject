@@ -8,3 +8,16 @@ This project is created to practice Markdown and Git.
 [Installation](#installation)
 [Usage](#usage)
 [License](#license)
+
+For more info about Git, visit the [Git Documentation](https://git-scm.com/doc).
+
+## Introduction
+
+## Features
+
+## Installation
+
+## Usage
+
+## License
+
