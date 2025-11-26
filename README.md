@@ -21,3 +21,4 @@ For more info about Git, visit the [Git Documentation](https://git-scm.com/doc).
 
 ## License
 
+![Project Logo](images/logo.png)
